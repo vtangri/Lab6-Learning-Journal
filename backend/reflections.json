@@ -1,0 +1,29 @@
+[
+  {
+    "id": "32f0391f-ef0d-43ff-89ed-7a3e63be13de",
+    "weekOfJournal": 15,
+    "journalName": "Testing JSON Backend",
+    "journalDate": "2024-11-25",
+    "taskName": "Implemented Python Backend",
+    "taskDescription": "Successfully created a Python backend with JSON file storage for the Learning Journal PWA. This includes API endpoints and validation.",
+    "technologies": [
+      "Python",
+      "JSON",
+      "JavaScript",
+      "PWA"
+    ],
+    "timestamp": "2025-11-25T13:47:15.747375"
+  },
+  {
+    "id": "d5e94284-e350-436c-a94d-86e6fbe3b08c",
+    "weekOfJournal": 7,
+    "journalName": "Flask Backend for PWA",
+    "journalDate": "2025-11-27",
+    "taskName": "Add Update Filter Journal Data from Reflection.json",
+    "taskDescription": "In this week we have learned how to setup flask as backend and Add Update Filter Journal Data from Reflection.json",
+    "technologies": [
+      "PWA"
+    ],
+    "timestamp": "2025-11-28T00:23:36.364515"
+  }
+]
